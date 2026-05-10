@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neon Login</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+    <main class="login-shell">
+      <section class="login-card" aria-label="账号访问">
+        <div class="brand-mark" aria-hidden="true">
+          <span></span>
+        </div>
+        <div class="card-header">
+          <p class="eyebrow">SECURE ACCESS</p>
+          <h1 id="form-title">欢迎回来</h1>
+          <p id="form-subtitle">登录控制台，继续管理你的数字空间。</p>
+        </div>
+
+        <form class="login-form" id="auth-form" novalidate>
+          <div class="form-alert" id="form-alert" role="status" aria-live="polite"></div>
+
+          <label class="field" data-field="account">
+            <input type="text" name="account" autocomplete="username" />
+            <span>账号 / 邮箱</span>
+            <small></small>
+          </label>
+
+          <label class="field optional-register" data-field="email" hidden>
+            <input type="email" name="email" autocomplete="email" />
+            <span>邮箱</span>
+            <small></small>
+          </label>
+
+          <label class="field password-field" data-field="password">
+            <input type="password" name="password" autocomplete="current-password" />
+            <span>密码</span>
+            <button class="password-toggle" type="button" aria-label="显示密码">显示</button>
+            <small></small>
+          </label>
+
+          <label class="field optional-register password-field" data-field="confirmPassword" hidden>
+            <input type="password" name="confirmPassword" autocomplete="new-password" />
+            <span>确认密码</span>
+            <button class="password-toggle" type="button" aria-label="显示确认密码">显示</button>
+            <small></small>
+          </label>
+
+          <div class="form-row">
+            <label class="remember">
+              <input type="checkbox" checked />
+              <span>保持登录</span>
+            </label>
+            <button class="link-button" type="button" data-mode="forgot">忘记密码？</button>
+          </div>
+
+          <button class="login-button" type="submit">
+            <span class="button-text">进入系统</span>
+            <span class="button-loader" aria-hidden="true"></span>
+          </button>
+        </form>
+
+        <p class="signup" id="mode-prompt">
+          没有账号？<button class="link-button" type="button" data-mode="register">申请访问权限</button>
+        </p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

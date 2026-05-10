@@ -1,0 +1,8 @@
+127.0.0.1 - - [10/May/2026 23:13:23] "GET /employee-login.html HTTP/1.1" 200 -
+127.0.0.1 - - [10/May/2026 23:13:23] "GET /admin-login.html HTTP/1.1" 200 -
+127.0.0.1 - - [10/May/2026 23:17:36] "GET /employee-login.html HTTP/1.1" 200 -
+127.0.0.1 - - [10/May/2026 23:17:36] "GET /assets/auth.css HTTP/1.1" 200 -
+127.0.0.1 - - [10/May/2026 23:17:36] "GET /assets/auth.js HTTP/1.1" 200 -
+127.0.0.1 - - [10/May/2026 23:17:36] code 404, message File not found
+127.0.0.1 - - [10/May/2026 23:17:36] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [10/May/2026 23:17:54] "GET /employee-login.html HTTP/1.1" 304 -

@@ -1,0 +1,25 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: dual-login-system
+  datasource:
+    url: jdbc:sqlite:./data/login-system.db
+    driver-class-name: org.sqlite.JDBC
+    hikari:
+      maximum-pool-size: 1
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema.sql
+
+app:
+  jwt:
+    secret: "replace-this-dev-secret-with-at-least-32-bytes-for-production"
+    expiration-minutes: 120
+  seed:
+    admin:
+      username: admin
+      password: Admin@12345
+      display-name: 系统管理员

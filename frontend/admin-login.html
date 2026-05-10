@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>管理员登录 | Control Console</title>
+    <link rel="stylesheet" href="assets/auth.css" />
+  </head>
+  <body data-page="admin">
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+    <main class="auth-shell admin-shell">
+      <section class="auth-card admin-card" aria-label="管理员登录">
+        <div class="brand-mark admin-mark" aria-hidden="true"><span></span></div>
+
+        <div class="card-header">
+          <p class="eyebrow">ADMIN CONSOLE</p>
+          <h1>管理员登录</h1>
+          <p>独立后台入口，用于员工账号创建与权限管理。</p>
+        </div>
+
+        <form class="auth-form" data-login-form novalidate>
+          <div class="form-alert" data-alert role="status" aria-live="polite"></div>
+
+          <label class="field">
+            <input type="text" name="username" autocomplete="username" />
+            <span>管理员账号</span>
+            <small></small>
+          </label>
+
+          <label class="field password-field">
+            <input type="password" name="password" autocomplete="current-password" />
+            <span>管理员密码</span>
+            <button class="password-toggle" type="button" aria-label="显示密码">显示</button>
+            <small></small>
+          </label>
+
+          <button class="auth-button admin-button" type="submit">
+            <span class="button-text">进入管理后台</span>
+            <span class="button-loader" aria-hidden="true"></span>
+          </button>
+        </form>
+
+        <section class="admin-panel" data-admin-panel hidden>
+          <div class="panel-head">
+            <div>
+              <p class="panel-label">ADMIN VERIFIED</p>
+              <h2 data-session-name>管理后台</h2>
+            </div>
+            <button class="ghost-button" type="button" data-logout>退出</button>
+          </div>
+
+          <form class="employee-form" data-employee-form novalidate>
+            <div class="form-alert" data-employee-alert role="status" aria-live="polite"></div>
+            <label class="field compact-field">
+              <input type="text" name="username" autocomplete="off" />
+              <span>员工账号</span>
+              <small></small>
+            </label>
+            <label class="field compact-field">
+              <input type="text" name="displayName" autocomplete="off" />
+              <span>员工姓名</span>
+              <small></small>
+            </label>
+            <label class="field compact-field password-field">
+              <input type="password" name="password" autocomplete="new-password" />
+              <span>初始密码</span>
+              <button class="password-toggle" type="button" aria-label="显示密码">显示</button>
+              <small></small>
+            </label>
+            <button class="auth-button admin-button" type="submit">
+              <span class="button-text">创建员工账号</span>
+              <span class="button-loader" aria-hidden="true"></span>
+            </button>
+          </form>
+
+          <div class="employee-list" data-employee-list></div>
+        </section>
+      </section>
+    </main>
+
+    <script src="assets/auth.js"></script>
+  </body>
+</html>

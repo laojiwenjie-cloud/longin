@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>员工登录 | Secure Workforce</title>
+    <link rel="stylesheet" href="assets/auth.css" />
+  </head>
+  <body data-page="employee">
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+    <main class="auth-shell employee-shell">
+      <section class="auth-card" aria-label="员工登录">
+        <div class="brand-mark" aria-hidden="true"><span></span></div>
+
+        <div class="card-header">
+          <p class="eyebrow">EMPLOYEE ACCESS</p>
+          <h1>员工登录</h1>
+          <p>仅限已创建的员工账号访问工作台。</p>
+        </div>
+
+        <form class="auth-form" data-login-form novalidate>
+          <div class="form-alert" data-alert role="status" aria-live="polite"></div>
+
+          <label class="field">
+            <input type="text" name="username" autocomplete="username" />
+            <span>员工账号</span>
+            <small></small>
+          </label>
+
+          <label class="field password-field">
+            <input type="password" name="password" autocomplete="current-password" />
+            <span>登录密码</span>
+            <button class="password-toggle" type="button" aria-label="显示密码">显示</button>
+            <small></small>
+          </label>
+
+          <button class="auth-button" type="submit">
+            <span class="button-text">进入员工工作台</span>
+            <span class="button-loader" aria-hidden="true"></span>
+          </button>
+        </form>
+
+        <section class="session-panel" data-session hidden>
+          <p class="panel-label">SESSION VERIFIED</p>
+          <h2 data-session-name>登录成功</h2>
+          <p data-session-role>员工权限已验证。</p>
+          <button class="ghost-button" type="button" data-logout>退出登录</button>
+        </section>
+      </section>
+    </main>
+
+    <script src="assets/auth.js"></script>
+  </body>
+</html>
